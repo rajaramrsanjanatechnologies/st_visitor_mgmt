@@ -1,4 +1,4 @@
-app_name = "visitor_management"
+app_name = "st_visitor_mgmt"
 app_title = "Sanjana Technologies Visitor Management"
 app_publisher = "Sanjana Technologies"
 app_description = "Sanjana Technologies Visitor Management"
@@ -14,10 +14,10 @@ app_license = "mit"
 # add_to_apps_screen = [
 # 	{
 # 		"name": "visitor_management",
-# 		"logo": "/assets/visitor_management/logo.png",
+# 		"logo": "/assets/st_visitor_mgmt/logo.png",
 # 		"title": "Sanjana Technologies Visitor Management",
 # 		"route": "/visitor_management",
-# 		"has_permission": "visitor_management.api.permission.has_app_permission"
+# 		"has_permission": "st_visitor_mgmt.api.permission.has_app_permission"
 # 	}
 # ]
 
@@ -25,12 +25,12 @@ app_license = "mit"
 # ------------------
 
 # include js, css files in header of desk.html
-# app_include_css = "/assets/visitor_management/css/visitor_management.css"
-# app_include_js = "/assets/visitor_management/js/visitor_management.js"
+# app_include_css = "/assets/st_visitor_mgmt/css/st_visitor_mgmt.css"
+# app_include_js = "/assets/st_visitor_mgmt/js/st_visitor_mgmt.js"
 
 # include js, css files in header of web template
-# web_include_css = "/assets/visitor_management/css/visitor_management.css"
-# web_include_js = "/assets/visitor_management/js/visitor_management.js"
+# web_include_css = "/assets/st_visitor_mgmt/css/st_visitor_mgmt.css"
+# web_include_js = "/assets/st_visitor_mgmt/js/st_visitor_mgmt.js"
 
 # include custom scss in every website theme (without file extension ".scss")
 # website_theme_scss = "visitor_management/public/scss/website"
@@ -78,49 +78,49 @@ app_license = "mit"
 
 # add methods and filters to jinja environment
 # jinja = {
-# 	"methods": "visitor_management.utils.jinja_methods",
-# 	"filters": "visitor_management.utils.jinja_filters"
+# 	"methods": "st_visitor_mgmt.utils.jinja_methods",
+# 	"filters": "st_visitor_mgmt.utils.jinja_filters"
 # }
 
 # Installation
 # ------------
 
-# before_install = "visitor_management.install.before_install"
-# after_install = "visitor_management.install.after_install"
+# before_install = "st_visitor_mgmt.install.before_install"
+# after_install = "st_visitor_mgmt.install.after_install"
 
 # Uninstallation
 # ------------
 
-# before_uninstall = "visitor_management.uninstall.before_uninstall"
-# after_uninstall = "visitor_management.uninstall.after_uninstall"
+# before_uninstall = "st_visitor_mgmt.uninstall.before_uninstall"
+# after_uninstall = "st_visitor_mgmt.uninstall.after_uninstall"
 
 # Integration Setup
 # ------------------
 # To set up dependencies/integrations with other apps
 # Name of the app being installed is passed as an argument
 
-# before_app_install = "visitor_management.utils.before_app_install"
-# after_app_install = "visitor_management.utils.after_app_install"
+# before_app_install = "st_visitor_mgmt.utils.before_app_install"
+# after_app_install = "st_visitor_mgmt.utils.after_app_install"
 
 # Integration Cleanup
 # -------------------
 # To clean up dependencies/integrations with other apps
 # Name of the app being uninstalled is passed as an argument
 
-# before_app_uninstall = "visitor_management.utils.before_app_uninstall"
-# after_app_uninstall = "visitor_management.utils.after_app_uninstall"
+# before_app_uninstall = "st_visitor_mgmt.utils.before_app_uninstall"
+# after_app_uninstall = "st_visitor_mgmt.utils.after_app_uninstall"
 
 # Build
 # ------------------
 # To hook into the build process
 
-# after_build = "visitor_management.build.after_build"
+# after_build = "st_visitor_mgmt.build.after_build"
 
 # Desk Notifications
 # ------------------
 # See frappe.core.notifications.get_notification_config
 
-# notification_config = "visitor_management.notifications.get_notification_config"
+# notification_config = "st_visitor_mgmt.notifications.get_notification_config"
 
 # Permissions
 # -----------
@@ -151,47 +151,47 @@ app_license = "mit"
 
 # scheduler_events = {
 # 	"all": [
-# 		"visitor_management.tasks.all"
+# 		"st_visitor_mgmt.tasks.all"
 # 	],
 # 	"daily": [
-# 		"visitor_management.tasks.daily"
+# 		"st_visitor_mgmt.tasks.daily"
 # 	],
 # 	"hourly": [
-# 		"visitor_management.tasks.hourly"
+# 		"st_visitor_mgmt.tasks.hourly"
 # 	],
 # 	"weekly": [
-# 		"visitor_management.tasks.weekly"
+# 		"st_visitor_mgmt.tasks.weekly"
 # 	],
 # 	"monthly": [
-# 		"visitor_management.tasks.monthly"
+# 		"st_visitor_mgmt.tasks.monthly"
 # 	],
 # }
 
 # Testing
 # -------
 
-# before_tests = "visitor_management.install.before_tests"
+# before_tests = "st_visitor_mgmt.install.before_tests"
 
 # Extend DocType Class
 # ------------------------------
 #
 # Specify custom mixins to extend the standard doctype controller.
 # extend_doctype_class = {
-# 	"Task": "visitor_management.custom.task.CustomTaskMixin"
+# 	"Task": "st_visitor_mgmt.custom.task.CustomTaskMixin"
 # }
 
 # Overriding Methods
 # ------------------------------
 #
 # override_whitelisted_methods = {
-# 	"frappe.desk.doctype.event.event.get_events": "visitor_management.event.get_events"
+# 	"frappe.desk.doctype.event.event.get_events": "st_visitor_mgmt.event.get_events"
 # }
 #
 # each overriding function accepts a `data` argument;
 # generated from the base implementation of the doctype dashboard,
 # along with any modifications made in other Frappe apps
 # override_doctype_dashboards = {
-# 	"Task": "visitor_management.task.get_dashboard_data"
+# 	"Task": "st_visitor_mgmt.task.get_dashboard_data"
 # }
 
 # exempt linked doctypes from being automatically cancelled
@@ -205,13 +205,13 @@ app_license = "mit"
 
 # Request Events
 # ----------------
-# before_request = ["visitor_management.utils.before_request"]
-# after_request = ["visitor_management.utils.after_request"]
+# before_request = ["st_visitor_mgmt.utils.before_request"]
+# after_request = ["st_visitor_mgmt.utils.after_request"]
 
 # Job Events
 # ----------
-# before_job = ["visitor_management.utils.before_job"]
-# after_job = ["visitor_management.utils.after_job"]
+# before_job = ["st_visitor_mgmt.utils.before_job"]
+# after_job = ["st_visitor_mgmt.utils.after_job"]
 
 # User Data Protection
 # --------------------
@@ -241,7 +241,7 @@ app_license = "mit"
 # --------------------------------
 
 # auth_hooks = [
-# 	"visitor_management.auth.validate"
+# 	"st_visitor_mgmt.auth.validate"
 # ]
 
 # Automatically update python controller files with type annotations for this app.

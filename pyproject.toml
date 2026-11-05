@@ -1,10 +1,10 @@
 [project]
-name = "visitor_management"
+name = "st_visitor_mgmt"
 authors = [
     { name = "Sanjana Technologies", email = "rajaram.r@sanjanatechnologies.com"}
 ]
 description = "Sanjana Technologies Visitor Management"
-requires-python = ">=3.14"
+requires-python = ">=3.10"
 readme = "README.md"
 dynamic = ["version"]
 dependencies = [
@@ -12,10 +12,9 @@ dependencies = [
 ]
 
 [build-system]
-requires = ["flit_core >=3.4,<4"]
-build-backend = "flit_core.buildapi"
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
 
-# These dependencies are only installed when developer mode is enabled
 [tool.bench.dev-dependencies]
 # package_name = "~=1.1.0"
 
@@ -63,3 +62,10 @@ typing-modules = ["frappe.types.DF"]
 quote-style = "double"
 indent-style = "tab"
 docstring-code-format = true
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["st_visitor_mgmt*"]
+
+[tool.bench.frappe-dependencies]
+frappe = ">=16.0.0,<17.0.0"
