@@ -1,0 +1,288 @@
+{
+ "app": "st_visitor_mgmt",
+ "doctype": "Workspace",
+ "name": "Visitor Management",
+ "label": "Visitor Management",
+ "title": "Visitor Management",
+ "module": "ST Visitor Mgmt",
+ "type": "Workspace",
+ "public": 1,
+ "is_hidden": 0,
+ "link_type": "DocType",
+ "links": [
+  {
+   "type": "Card Break",
+   "label": "Visitor Records",
+   "link_type": "DocType",
+   "link_count": 1,
+   "hidden": 0,
+   "is_query_report": 0,
+   "onboard": 0
+  },
+  {
+   "type": "Link",
+   "label": "Visitor",
+   "link_to": "Visitor",
+   "link_type": "DocType",
+   "hidden": 0,
+   "is_query_report": 0,
+   "link_count": 0,
+   "dependencies": "",
+   "onboard": 0
+  },
+  {
+   "type": "Link",
+   "label": "Visitor Identities",
+   "link_to": "Visitor Identity",
+   "link_type": "DocType",
+   "hidden": 0,
+   "is_query_report": 0,
+   "link_count": 0,
+   "dependencies": "",
+   "onboard": 0
+  },
+  {
+   "type": "Link",
+   "label": "Visits",
+   "link_to": "Visit",
+   "link_type": "DocType",
+   "hidden": 0,
+   "is_query_report": 0,
+   "link_count": 0,
+   "dependencies": "",
+   "onboard": 0
+  },
+  {
+   "type": "Link",
+   "label": "Approval Rules",
+   "link_to": "Visitor Approval Rule",
+   "link_type": "DocType",
+   "hidden": 0,
+   "is_query_report": 0,
+   "link_count": 0,
+   "dependencies": "",
+   "onboard": 0
+  },
+  {
+   "type": "Link",
+   "label": "Visitor Approvals",
+   "link_to": "Visitor Approval",
+   "link_type": "DocType",
+   "hidden": 0,
+   "is_query_report": 0,
+   "link_count": 0,
+   "dependencies": "",
+   "onboard": 0
+  },
+  {
+   "type": "Card Break",
+   "label": "Configuration",
+   "link_type": "DocType",
+   "link_count": 4,
+   "hidden": 0,
+   "is_query_report": 0,
+   "onboard": 0
+  },
+  {
+   "type": "Link",
+   "label": "Visitor Categories",
+   "link_to": "Visitor Category",
+   "link_type": "DocType",
+   "hidden": 0,
+   "is_query_report": 0,
+   "link_count": 0,
+   "dependencies": "",
+   "onboard": 0
+  },
+  {
+   "type": "Link",
+   "label": "Visit Purposes",
+   "link_to": "Visit Purpose",
+   "link_type": "DocType",
+   "hidden": 0,
+   "is_query_report": 0,
+   "link_count": 0,
+   "dependencies": "",
+   "onboard": 0
+  },
+  {
+   "type": "Link",
+   "label": "Visitor Locations",
+   "link_to": "Visitor Location",
+   "link_type": "DocType",
+   "hidden": 0,
+   "is_query_report": 0,
+   "link_count": 0,
+   "dependencies": "",
+   "onboard": 0
+  },
+  {
+   "type": "Link",
+   "label": "Visitor Gates",
+   "link_to": "Visitor Gate",
+   "link_type": "DocType",
+   "hidden": 0,
+   "is_query_report": 0,
+   "link_count": 0,
+   "dependencies": "",
+   "onboard": 0
+  },
+  {
+   "type": "Card Break",
+   "label": "Security Operations",
+   "link_type": "DocType",
+   "link_count": 6,
+   "hidden": 0,
+   "is_query_report": 0,
+   "onboard": 0
+  },
+  {
+   "type": "Link",
+   "label": "Visitors Currently Inside",
+   "link_to": "Visitors Currently Inside",
+   "link_type": "Report",
+   "hidden": 0,
+   "is_query_report": 1,
+   "onboard": 0
+  },
+  {
+   "type": "Link",
+   "label": "Emergency Evacuation List",
+   "link_to": "Emergency Evacuation",
+   "link_type": "Report",
+   "hidden": 0,
+   "is_query_report": 1,
+   "onboard": 0
+  },
+  {
+   "type": "Link",
+   "label": "Visitor Invitations",
+   "link_to": "Visitor Invitation",
+   "link_type": "DocType",
+   "hidden": 0,
+   "is_query_report": 0,
+   "link_count": 0,
+   "dependencies": "",
+   "onboard": 0
+  },
+  {
+   "type": "Link",
+   "label": "Visitor Passes",
+   "link_to": "Visitor Pass",
+   "link_type": "DocType",
+   "hidden": 0,
+   "is_query_report": 0,
+   "link_count": 0,
+   "dependencies": "",
+   "onboard": 0
+  },
+  {
+   "type": "Link",
+   "label": "Checkpoint Logs",
+   "link_to": "Visitor Checkpoint Log",
+   "link_type": "DocType",
+   "hidden": 0,
+   "is_query_report": 0,
+   "link_count": 0,
+   "dependencies": "",
+   "onboard": 0
+  },
+  {
+   "type": "Link",
+   "label": "Visitor Incidents",
+   "link_to": "Visitor Incident",
+   "link_type": "DocType",
+   "hidden": 0,
+   "is_query_report": 0,
+   "link_count": 0,
+   "dependencies": "",
+   "onboard": 0
+  },
+  {
+   "type": "Link",
+   "label": "Visitor Blacklist",
+   "link_to": "Visitor Blacklist",
+   "link_type": "DocType",
+   "hidden": 0,
+   "is_query_report": 0,
+   "link_count": 0,
+   "dependencies": "",
+   "onboard": 0
+  },
+  {
+   "type": "Link",
+   "label": "Visitor Settings",
+   "link_to": "Visitor Settings",
+   "link_type": "DocType",
+   "hidden": 0,
+   "is_query_report": 0,
+   "link_count": 0,
+   "dependencies": "",
+   "onboard": 0
+  },
+  {
+   "type": "Link",
+   "label": "Visitor Policies",
+   "link_to": "Visitor Policy",
+   "link_type": "DocType",
+   "hidden": 0,
+   "is_query_report": 0,
+   "onboard": 0
+  },
+  {
+   "type": "Card Break",
+   "label": "Notifications and Audit",
+   "link_type": "DocType",
+   "link_count": 3,
+   "hidden": 0,
+   "is_query_report": 0,
+   "onboard": 0
+  },
+  {
+   "type": "Link",
+   "label": "Notification Templates",
+   "link_to": "Visitor Notification Template",
+   "link_type": "DocType",
+   "hidden": 0,
+   "is_query_report": 0,
+   "onboard": 0
+  },
+  {
+   "type": "Link",
+   "label": "Notification Rules",
+   "link_to": "Visitor Notification Rule",
+   "link_type": "DocType",
+   "hidden": 0,
+   "is_query_report": 0,
+   "onboard": 0
+  },
+  {
+   "type": "Link",
+   "label": "Notification Log",
+   "link_to": "Visitor Notification Log",
+   "link_type": "DocType",
+   "hidden": 0,
+   "is_query_report": 0,
+   "onboard": 0
+  },
+  {
+   "type": "Link",
+   "label": "Policy Acceptances",
+   "link_to": "Visitor Policy Acceptance",
+   "link_type": "DocType",
+   "hidden": 0,
+   "is_query_report": 0,
+   "onboard": 0
+  }
+ ],
+ "content": "[{\"id\":\"st-visitor-mgmt-1\",\"type\":\"card\",\"data\":{\"card_name\":\"Visitor Records\",\"col\":3}},{\"id\":\"st-visitor-mgmt-3\",\"type\":\"card\",\"data\":{\"card_name\":\"Security Operations\",\"col\":3}},{\"id\":\"st-visitor-mgmt-4\",\"type\":\"card\",\"data\":{\"card_name\":\"Notifications and Audit\",\"col\":3}},{\"id\":\"st-visitor-mgmt-2\",\"type\":\"card\",\"data\":{\"card_name\":\"Configuration\",\"col\":3}}]",
+ "charts": [],
+ "custom_blocks": [],
+ "number_cards": [],
+ "quick_lists": [],
+ "roles": [],
+ "shortcuts": [],
+ "modified": "2026-11-18 21:35:00",
+ "creation": "2026-11-07 11:17:30.420930",
+ "modified_by": "Administrator"
+}
