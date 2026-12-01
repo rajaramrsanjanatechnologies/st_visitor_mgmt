@@ -43,8 +43,17 @@ def _send(log, visit):
 		log.save(ignore_permissions=True)
 		return
 	try:
-		context = {"visit": visit, "visitor": frappe.get_doc("Visitor Identity", visit.visitor_identity)}
-		frappe.sendmail(recipients=[log.recipient], subject=frappe.render_template(template.subject or "Visitor Update", context), message=frappe.render_template(template.message, context), now=False)
+		visitor_doc = frappe.get_doc("Visitor Identity", visit.visitor_identity) if visit.visitor_identity else None
+		context = {
+			"visit": visit.as_dict(),
+			"visitor": visitor_doc.as_dict() if visitor_doc else {},
+		}
+		frappe.sendmail(
+			recipients=[log.recipient],
+			subject=frappe.render_template(template.subject or "Visitor Update", context),
+			message=frappe.render_template(template.message, context),
+			now=False,
+		)
 		log.update({"status": "Submitted", "provider": "Frappe Email", "attempt_count": log.attempt_count + 1, "last_attempt": now_datetime()})
 	except Exception:
 		log.update({"status": "Failed", "attempt_count": log.attempt_count + 1, "last_attempt": now_datetime(), "failure_reason": "Email submission failed. See Error Log."})
